@@ -203,6 +203,8 @@ export default function RoommateUtilitiesPage() {
       <UseCaseCta
         primaryHref="/calculators/trip"
         primaryLabel="Track utilities + rent"
+        secondaryHref="/calculators/bses-bill-split"
+        secondaryLabel="BSES submeter bill split"
         blurb="Use the Trip Splitter for ongoing households — log monthly bills, see balances, settle in 1-2 UPI transfers. Free, no signup."
       />
 

@@ -378,6 +378,12 @@ export default function FeaturesPage() {
             >
               Single bill splitter
             </Link>
+            <Link
+              href="/calculators/bses-bill-split"
+              className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            >
+              BSES electricity bill
+            </Link>
           </div>
         </div>
       </section>
